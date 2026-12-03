@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Make-a-Gift/  
 **Repository:** https://github.com/Chandrasen74/Make-a-Gift
 
+![Demo GIF of Make-a-Gift](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Make-a-Gift](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Make-a-Gift` is a HTML/CSS/JavaScript project.
